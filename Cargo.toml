@@ -1,0 +1,9 @@
+[package]
+name = "bakir-opt"
+version = "1.0.0"
+edition = "2021"
+authors = ["abuhussenb"]
+description = "أداة متطورة لصيانة وتحسين أداء أنظمة دبيان الخام"
+
+[dependencies]
+colored = "2.0" # لإضافة الألوان الاحترافية في الترمنال
